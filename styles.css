@@ -1,0 +1,79 @@
+body { 
+    background-color: black; 
+    font-family: "Lucida Console", "Courier New", monospace;
+    color: white;
+
+    display: flex;             
+    flex-direction: column;    
+    justify-content: center;    
+    align-items: center;        
+    height: 100vh;              
+    margin: 0;   
+    font-size: 30px;               
+}
+
+h1#title {
+    overflow: hidden;
+    border-right: .15em solid white;
+    white-space: nowrap;
+    margin: 0 auto;
+    letter-spacing: .15em;
+    animation:
+        typing 1.25s steps(19, end), 
+        blink-caret .75s step-end infinite;
+}
+
+@keyframes typing {
+    from {width: 0}
+    to {width: 19ch}
+}
+
+@keyframes blink-caret {
+    from, to {border-color: transparent}
+    50% {border-color: white; }
+}
+
+#question {
+    margin-top: 20px;
+    background-color: rgb(12, 12, 12);
+    color: white;
+    font-size: 30px;
+}
+
+#submit-question {
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    opacity: 0.1;
+    /* position: relative;
+    top: 15px;
+    left: 10px; */
+    font-size: 30px; 
+}
+
+#submit-question:hover {
+    cursor: grab;
+}
+
+.search-bar {
+    display: flex;
+}
+
+div#results {
+    opacity: 0.5;
+}
+
+#return-to-homepage {
+    position: absolute;
+    left: 50px;
+    top: 25px;
+}
+
+#return-to-homepage:hover {
+    cursor: grab
+}
+
+#results {
+    width: 80%;
+    height: 90%;
+}
